@@ -76,10 +76,10 @@ const navItems = [
   { to: '/spending', labelKey: 'nav.finance', icon: 'finance' },
   { to: '/demand', labelKey: 'nav.demandForecast', icon: 'demand' },
   { to: '/restocking', labelKey: 'nav.restocking', icon: 'restocking' },
-  { to: '/reports', label: 'Reports', icon: 'reports' }
+  { to: '/reports', labelKey: 'nav.reports', icon: 'reports' }
 ]
 
-const labelOf = (item) => (item.labelKey ? t(item.labelKey) : item.label)
+const labelOf = (item) => t(item.labelKey)
 
 const icons = {
   overview: ['M3 3h7v9H3z', 'M14 3h7v5h-7z', 'M14 12h7v9h-7z', 'M3 16h7v5H3z'],

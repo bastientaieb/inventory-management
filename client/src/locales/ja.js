@@ -7,6 +7,7 @@ export default {
     finance: '財務',
     demandForecast: '需要予測',
     restocking: '補充発注',
+    reports: 'レポート',
     collapseSidebar: 'サイドバーを折りたたむ',
     expandSidebar: 'サイドバーを展開',
     companyName: '触媒コンポーネンツ',
@@ -331,6 +332,30 @@ export default {
     dueDate: '期限',
     addTask: 'タスクを追加',
     noTasks: 'タスクがありません。上記からタスクを追加してください！'
+  },
+
+  // Reports
+  reports: {
+    title: '業績レポート',
+    description: '四半期ごとの業績指標と月次推移を確認します',
+    loading: 'レポートを読み込み中...',
+    loadError: 'レポートの読み込みに失敗しました: {message}',
+    noData: '現在のフィルターに一致する注文はありません',
+    totalRevenue: '総売上',
+    avgMonthlyRevenue: '月平均売上',
+    totalOrders: '総注文数',
+    bestQuarter: '最も好調な四半期',
+    quarterlyPerformance: '四半期業績',
+    monthlyRevenueTrend: '月次売上推移',
+    monthOverMonth: '前月比分析',
+    quarter: '四半期',
+    month: '月',
+    orders: '注文数',
+    revenue: '売上',
+    avgOrderValue: '平均注文額',
+    fulfillmentRate: '納品率',
+    change: '増減',
+    growthRate: '成長率'
   },
 
   // Language

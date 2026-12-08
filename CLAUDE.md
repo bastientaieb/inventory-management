@@ -66,7 +66,7 @@ cd tests && uv run pytest backend/test_inventory.py::TestInventoryEndpoints::tes
 - `GET /api/dashboard/summary` - All filters
 - `GET /api/demand`, `/api/backlog` - No filters
 - `GET /api/spending/*` - Summary, monthly, categories, transactions
-- `GET /api/reports/quarterly`, `/api/reports/monthly-trends`
+- `GET /api/reports/quarterly`, `/api/reports/monthly-trends` - All filters
 - `GET|POST /api/restocking-orders` - Orders from the Restocking tab, held in memory (lost on restart). Prices and lead times come from `demand_forecasts.json`, never from the request
 
 ## Known Gaps (code as it stands)
